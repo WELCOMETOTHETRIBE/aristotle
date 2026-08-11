@@ -62,7 +62,7 @@
     "crypto-js": "^4.2.0",
     "date-fns": "^4.1.0",
     "framer-motion": "^12.23.12",
-    "hono": "^3.12.8",
+    "hono": "^4.12.14",
     "jose": "^6.1.0",
     "jsonwebtoken": "^9.0.2",
     "lodash-es": "^4.17.21",
